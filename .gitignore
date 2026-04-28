@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# Docker / local files
+*.log
+.DS_Store
+
+# Cog / model cache
+model/weights/
+model/.cog/
+model/.cache/
+model/*.jpg
+model/*.jpeg
+model/*.png
+model/input.*
